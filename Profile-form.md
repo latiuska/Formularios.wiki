@@ -15,7 +15,7 @@
                 <img src="{{request.user.profile.avatar.url}}" class="img-fluid"> <!--Me dirige a la url asignada con las imágenes-->
                 <p class="mt-1">¿Borrar? <input type="checkbox" id="avatar-clear" name="avatar-clear" /></p>
             {% else %}
-            <img src="{% static 'registration/img/no-avatar.jpg' %}" class="img-fluid"> <!--Me dirige a la url asignada con las imágenes-->
+            <img src="{% static 'registration/img/no-avatar.jpg' %}" class="img-fluid"> <!--En caso de no tener avatar asigna uno por defecto-->
               {% endif %}
             </div>
             <!-- Formulario -->
@@ -33,6 +33,9 @@
   </div>
 </main>
 {% endblock %}
+
 ![image](https://github.com/latiuska/Formularios/assets/168832962/3904785d-9333-4d69-8e4e-b81f12012159)
+![image](https://github.com/latiuska/Formularios/assets/168832962/70901dd7-2a67-421d-a59e-bdd9d5e8a710)
+
 
 
